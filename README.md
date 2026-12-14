@@ -27,3 +27,6 @@ Collecte des métriques : Installation de "prometheus-node-exporter" sur srv02 e
 Visualisation et alertes : Connexion de prometheus comme source de données dans Grafana et import de tableaux de bord (CPU,Ram,Disque,Réseau).
 Ajout de sonds dans Uptime Kuma pour surveiller la disponibilité des services et du réseau.
 Test de valdiation : Génération de charge CPU sur srv02 e vérification de la montée en charge en temps réel sur Grafana.
+
+<img width="1915" height="937" alt="Capture d&#39;écran 2026-12-14 180510" src="https://github.com/user-attachments/assets/15ce8b1a-224e-4ad1-b873-e995620afec0" />
+<img width="1917" height="942" alt="Capture d&#39;écran 2026-12-14 180451" src="https://github.com/user-attachments/assets/22827931-ab7a-477d-86dd-1d26478e647f" />
